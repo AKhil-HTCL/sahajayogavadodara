@@ -896,5 +896,33 @@
 
 
 
+    let index = 0;
+
+function moveSlide(direction) {
+  const slider = document.querySelector(".slider");
+  const totalSlides = document.querySelectorAll(".card").length;
+
+  index += direction;
+
+  if (index < 0) index = totalSlides - 1;
+  if (index >= totalSlides) index = 0;
+
+  slider.style.transform = `translateX(-${index * 100}%)`;
+}
+
+
+window.currentIndex = 0;
+
+window.changeCard = function(direction) {
+  const track = document.querySelector(".slider-track");
+  const totalCards = document.querySelectorAll(".self-realization-card").length;
+
+  currentIndex += direction;
+
+  if (currentIndex < 0) currentIndex = totalCards - 1;
+  if (currentIndex >= totalCards) currentIndex = 0;
+
+  track.style.transform = `translateX(-${currentIndex * 100}%)`;
+};
 
 })(window.jQuery);
