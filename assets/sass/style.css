@@ -3446,7 +3446,7 @@ img {
   }
 }
 
-.wpo-hero-slider .slide-inner .wpo-static-hero-inner .slide-text ul,
+.wpo-hero-slider .slide-inner .wpo-static-hero-inner .ul,
 .wpo-hero-slider .hero-inner .wpo-static-hero-inner .slide-text ul,
 .static-hero .slide-inner .wpo-static-hero-inner .slide-text ul,
 .static-hero .hero-inner .wpo-static-hero-inner .slide-text ul,
@@ -4138,6 +4138,7 @@ img {
     -webkit-box-shadow: 0 0 0 45px rgba(59, 81, 125, 0.01);
     box-shadow: 0 0 0 45px rgba(59, 81, 125, 0.01);
   }
+
 }
 
 /*--------------------------------------------------------------
@@ -10491,3 +10492,201 @@ img {
   margin-bottom: 1.8em;
 }
 /*# sourceMappingURL=style.css.map */
+
+
+
+/* ===== Custom Hero Text Styling ===== */
+.static-hero .slide-text p {
+    font-size: 18px;     /* increase size */
+    color: #ffffff;      /* white text */
+    line-height: 1.7;
+}
+
+.static-hero .slide-text p {
+    text-align: justify;
+    font-size: 17px;
+    color: #ffffff;
+    line-height: 1.7;
+    max-width: 600px;  
+}
+.wpo-static-hero-inner {
+    padding-right: 30px;
+}
+
+
+.about-content-area p {
+    text-align: justify;
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+.about-content-area h4 {
+    color: #B1502C;  
+}
+
+
+.mission-vision h2 {
+    color: #B1502C;
+    margin-bottom: 10px;
+    font-family: "Playfair Display", serif;
+}
+
+.mission-vision p {
+    text-align: justify;
+    line-height: 1.8;
+}
+
+
+.chakra-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.wpo-section-title h2 {
+    margin-bottom: 30px;
+}
+.chakra-content strong {
+    color: #b1502c;
+    font-weight: 600;
+}
+.chakra-content p {
+    line-height: 1.9;
+}
+
+
+/* CARD */
+.self-realization-card {
+  position: relative;
+  width: 100%;
+  min-width: 100%; /* for slider */
+  border-radius: 20px;
+  background: #d6c6bb;
+  padding: 40px 80px;
+  max-width: 900px;
+  margin: 50px auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.4s ease;
+  overflow: hidden;
+}
+
+/* CONTENT */
+.card-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+/* HEADING */
+.card-content h2 {
+  color: #b1502c;
+  font-size: 28px;
+  margin-bottom: 20px;
+   font-family: "Playfair Display", serif;
+}
+
+/* PARAGRAPH */
+.card-content p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  text-align: justify;
+  hyphens: auto;
+   
+}
+
+/* BUTTON */
+.experience-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #b36b4c;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  position: relative;
+}
+
+.experience-btn:hover {
+  background: #944f34;
+}
+
+/* SLIDER */
+.slider-wrapper {
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+/* ARROWS */
+.arrow {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  background: #b1502c;
+  color: #fff;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.arrow:hover {
+  background: #8e3f1f;
+}
+
+.left-arrow {
+  left: 10px;
+}
+
+.right-arrow {
+  right: 10px;
+}
+
+
+.custom-banner {
+  width: 100%;
+  height: 400px;
+  background: url('../images/subtle-banner.png') center/cover no-repeat;
+  position: relative;
+   display: flex;            
+  align-items: center;        
+  justify-content: center;   
+}
+
+/* Optional overlay */
+.banner-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3); /* soft dark overlay */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-overlay h2 {
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+/* TEXT */
+.banner-text h2 {
+  color: #b1502c; /* same as Channels */
+  font-size: 48px;
+  font-family: "Playfair Display", serif; /* elegant theme font */
+  font-weight: 600;
+  text-align: center;
+}
+
+
